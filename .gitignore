@@ -1,0 +1,9 @@
+/node_modules
+
+
+.DS_Store
+.env
+.env.local
+.env.prod
+
+# Build the image based on the official Node.js 16 image

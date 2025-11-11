@@ -1,0 +1,72 @@
+{
+  "name": "read-dat-file",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "NODE_ENV=production node server.js",
+    "test": "jest",
+    "build": "node app/build.js",
+    "start:server": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.7.1+sha512.2d92c86b7928dc8284f53494fb4201f983da65f0fb4f0d40baafa5cf628fa31dae3e5968f12466f17df7e97310e30f343a648baea1b9b350685dafafffdf5808",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.775.0",
+    "@fastify/awilix": "^7.0.0",
+    "@fastify/aws-lambda": "^5.1.4",
+    "@fastify/cors": "^11.0.0",
+    "@fastify/helmet": "^13.0.1",
+    "@fastify/http-proxy": "^11.1.2",
+    "@fastify/multipart": "^9.0.3",
+    "@fastify/one-line-logger": "^2.0.2",
+    "@fastify/routes": "^6.0.2",
+    "@fastify/routes-stats": "^4.0.2",
+    "@fastify/schedule": "^6.0.0",
+    "@fastify/static": "^8.1.1",
+    "@fastify/swagger": "^9.4.2",
+    "@fastify/swagger-ui": "^5.2.2",
+    "@fastify/websocket": "^11.0.2",
+    "@scalar/fastify-api-reference": "^1.28.7",
+    "amqplib": "^0.10.5",
+    "archiver": "^7.0.1",
+    "awilix": "^12.0.5",
+    "axios": "^1.8.4",
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "fastify": "^5.2.1",
+    "fastify-healthcheck": "^5.1.0",
+    "lodash": "^4.17.21",
+    "multer": "1.4.5-lts.2",
+    "mysql2": "^3.14.0",
+    "pino": "^9.6.0",
+    "pino-pretty": "^13.0.0",
+    "toad-scheduler": "^3.0.1",
+    "uuid": "^11.1.0",
+    "vite": "^6.2.5",
+    "vite-plugin-fastify": "^1.2.5",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.18.1",
+    "esbuild": "^0.25.1",
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.9",
+    "serverless": "^4.9.1",
+    "serverless-esbuild": "^1.55.0",
+    "serverless-offline": "^14.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "serverless"
+    ]
+  }
+}
